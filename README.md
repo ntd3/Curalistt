@@ -10,7 +10,7 @@ Create course playlist based on youtube video urls and share it with the communi
 ## Setup & Run
 ```bash
 # 1. Clone and enter the project
-git clone https://github.com/ntd3/Curalistt
+git clone https://github.com/ntd3/Curalistt.git
 cd curalist
 
 # 2. Install Django
