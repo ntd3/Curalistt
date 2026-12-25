@@ -1,13 +1,6 @@
 # Curalist
 
-Turn clusters of YouTube videos and blog links into clean, distraction-free mini-courses. Built with Django and Tailwind CSS.
-
-## Features
-- **Playlist to Course:** Paste YouTube URLs or guide links in order—YouTube links auto-embed as responsive players.
-- **User Accounts:** Built-in signup, login, and logout powered by `django.contrib.auth`.
-- **One Vote Per Account:** Database-enforced unique upvoting (`CourseVote`) that toggles on/off.
-- **Progress Tracking:** Per-user lesson completion saved to the database (`LessonProgress`).
-- **Course Ownership:** Only a course's author can delete it.
+Create course playlist based on youtube video urls and share it with the community. Vote on the best ones to get the best playlists for different types of courses.
 
 ## Tech Stack
 - Python / Django 6
@@ -17,7 +10,7 @@ Turn clusters of YouTube videos and blog links into clean, distraction-free mini
 ## Setup & Run
 ```bash
 # 1. Clone and enter the project
-git clone <your-repo-url>
+git clone https://github.com/ntd3/Curalistt
 cd curalist
 
 # 2. Install Django
